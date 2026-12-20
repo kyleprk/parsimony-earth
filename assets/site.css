@@ -260,6 +260,7 @@ p { text-wrap: pretty; }
     color: var(--ink-soft);
     max-width: 34rem;
 }
+.landscape-head p { max-width: none; }
 .page-body {
     max-width: 42rem;
     padding-top: 28px;
