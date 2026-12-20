@@ -506,17 +506,17 @@ p { text-wrap: pretty; }
 .cat-terrestrial .icon * { animation-delay: 0.35s; }
 .cat-water { animation-delay: 0.08s; }
 .cat-water .icon * { animation-delay: 0.47s; }
-.cat-energy { animation-delay: 0.16s; }
-.cat-energy .icon * { animation-delay: 0.59s; }
-.cat-industry { animation-delay: 0.24s; }
-.cat-industry .icon * { animation-delay: 0.71s; }
-.cat-buildings { animation-delay: 0.32s; }
-.cat-buildings .icon * { animation-delay: 0.83s; }
+.cat-atmosphere { animation-delay: 0.16s; }
+.cat-atmosphere .icon * { animation-delay: 0.59s; }
+.cat-energy { animation-delay: 0.24s; }
+.cat-energy .icon * { animation-delay: 0.71s; }
+.cat-industry { animation-delay: 0.32s; }
+.cat-industry .icon * { animation-delay: 0.83s; }
 .cat-transportation { animation-delay: 0.40s; }
 .cat-transportation .icon * { animation-delay: 0.95s; }
-.cat-methane { animation-delay: 0.48s; }
-.cat-methane .icon * { animation-delay: 1.07s; }
-.cat-food { animation-delay: 0.56s; }
-.cat-food .icon * { animation-delay: 1.19s; }
-.cat-removal { animation-delay: 0.64s; }
-.cat-removal .icon * { animation-delay: 1.31s; }
+.cat-food { animation-delay: 0.48s; }
+.cat-food .icon * { animation-delay: 1.07s; }
+.cat-waste { animation-delay: 0.56s; }
+.cat-waste .icon * { animation-delay: 1.19s; }
+.cat-carbon-management { animation-delay: 0.64s; }
+.cat-carbon-management .icon * { animation-delay: 1.31s; }
