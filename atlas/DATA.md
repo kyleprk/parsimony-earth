@@ -1,0 +1,8 @@
+# Atlas data snapshot
+
+- World Development Indicators, source 2, observations for 2023, retrieved December 20, 2026; API metadata last updated December 16, 2026.
+- Source endpoint: https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS;EG.CFT.ACCS.ZS;SH.H2O.BASW.ZS;SH.STA.BASS.ZS;SN.ITK.DEFC.ZS;SP.POP.TOTL?source=2&date=2023&format=json&per_page=2000
+- Original producers: Tracking SDG 7 consortium (electricity, clean cooking), WHO/UNICEF JMP (basic water and sanitation), FAO (undernourishment), World Bank WDI (population). See linked indicator metadata for details and licenses; clean cooking source publication carries attribution/noncommercial terms.
+- The CSV includes 217 non-aggregate economies from the API. Empty cells are missing values. Source access percentages are rounded to four decimal places; population counts are as reported. Need is calculated as 100 minus the access percentage; undernourishment is already a measure of need. The affected population is an approximation computed from rate times same-year population. FAO's reporting floor of 2.5% is treated as an upper bound.
+- The boundary data are Natural Earth, 1:110m, available in the public-domain Geo Countries package: https://github.com/datasets/geo-countries/blob/main/data/countries-110m.geojson . Original format retained. No representation of Antarctica in the map; small countries remain selectable even without polygons. Natural Earth boundaries depict de facto control and do not express any political position.
+- All map assets are served locally; no external services or analytics are used by the page.

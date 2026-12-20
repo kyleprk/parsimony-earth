@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; connect-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; upgrade-insecure-requests">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atlas · Parsimony Earth</title>
+    <meta name="description" content="Explore where unmet human needs are greatest and which climate solutions may help address them.">
+    <link rel="canonical" href="https://parsimonyearth.com/atlas/">
+    <link rel="preload" href="/assets/fonts/public-sans-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/source-serif-4-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
+    <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
+    <link rel="icon" href="/favicon-32.png?v=2" type="image/png" sizes="32x32">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
+    <link rel="stylesheet" href="/assets/site.css?v=3f613803">
+    <link rel="stylesheet" href="/assets/atlas.css?v=1">
+    <script src="/assets/atlas.js?v=1" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header wrap">
+        <a class="wordmark" href="/" aria-label="Parsimony Earth, home"><img class="mark" src="/assets/logo.svg" alt="" width="40" height="40"><span>Parsimony <em>Earth</em></span></a>
+        <nav class="site-nav" aria-label="Sections">
+            <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="/landscape/">Landscape</a></li>
+                <li><a href="/atlas/" aria-current="page">Atlas</a></li>
+                <li><a href="/about/">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main" class="wrap">
+        <header class="page-head atlas-head">
+            <h1>Atlas</h1>
+            <p>Where are unmet human needs greatest?</p>
+        </header>
+        <section class="atlas" aria-label="World map of unmet human needs">
+            <div class="atlas-controls">
+                <div class="atlas-control">
+                    <label for="atlas-indicator">Human need</label>
+                    <select id="atlas-indicator" disabled>
+                        <option value="electricity">Electricity access</option>
+                        <option value="cooking">Clean cooking</option>
+                        <option value="water">Basic drinking water</option>
+                        <option value="sanitation">Basic sanitation</option>
+                        <option value="food">Undernourishment</option>
+                    </select>
+                </div>
+                <fieldset class="atlas-control atlas-mode" id="atlas-mode" disabled>
+                    <legend>Measure</legend>
+                    <div class="atlas-toggle">
+                        <label><input type="radio" name="atlas-measure" value="rate" checked><span>Share of population</span></label>
+                        <label><input type="radio" name="atlas-measure" value="count"><span>People affected</span></label>
+                    </div>
+                </fieldset>
+                <div class="atlas-control atlas-country-control">
+                    <label for="atlas-country">Country or territory</label>
+                    <select id="atlas-country" disabled><option value="">Select a country</option></select>
+                </div>
+            </div>
+            <div class="atlas-map-heading">
+                <div><h2 id="atlas-map-title">People without electricity access</h2><p id="atlas-map-caption">2023 &middot; Share of population</p></div>
+                <span id="atlas-coverage" class="atlas-muted"></span>
+            </div>
+            <figure class="atlas-figure">
+                <div class="atlas-map-frame">
+                    <svg id="atlas-map" class="atlas-map" viewBox="0 0 1000 445" role="img" aria-labelledby="atlas-svg-title atlas-svg-description" xmlns="http://www.w3.org/2000/svg">
+                        <title id="atlas-svg-title">World map of unmet human needs</title>
+                        <desc id="atlas-svg-description">Country shading represents the selected indicator. Use the country selector for accessible access to all values.</desc>
+                        <defs>
+                            <pattern id="atlas-nodata" width="5" height="5" patternUnits="userSpaceOnUse"><rect width="5" height="5" fill="#e5e7e4"/><path d="M0 5L5 0" stroke="#aeb5af" stroke-width=".65"/></pattern>
+                        </defs>
+                        <g id="atlas-countries"></g>
+                    </svg>
+                    <p id="atlas-loading" class="atlas-loading" role="status">Loading the map&hellip;</p>
+                    <div class="atlas-map-tools" aria-label="Map zoom controls">
+                        <button id="atlas-zoom-in" type="button" aria-label="Zoom in" disabled>+</button>
+                        <button id="atlas-zoom-out" type="button" aria-label="Zoom out" disabled>&minus;</button>
+                        <button id="atlas-reset" type="button" aria-label="Reset map view" disabled>Reset</button>
+                    </div>
+                </div>
+                <figcaption>
+                    <div class="atlas-legend" id="atlas-legend" aria-label="Map legend"></div>
+                    <p class="atlas-map-note" id="atlas-map-note">Select a country to explore the data. Darker colours indicate greater need. Hatched areas have no reported value.</p>
+                </figcaption>
+            </figure>
+            <noscript><p class="atlas-notice">JavaScript is needed for the interactive map. <a class="u" href="/atlas/indicators-2023.csv">Download the indicator data (CSV)</a>.</p></noscript>
+            <div class="atlas-results">
+                <section class="atlas-detail" aria-labelledby="atlas-detail-name">
+                    <h2 id="atlas-detail-name">Explore a country</h2>
+                    <div id="atlas-detail" aria-live="polite">
+                        <p class="atlas-muted">Choose a country on the map or in the selector to see the share and estimated number of people affected.</p>
+                    </div>
+                    <section class="atlas-pathways" aria-labelledby="atlas-pathways-title">
+                        <h3 id="atlas-pathways-title">Relevant climate solutions</h3>
+                        <p id="atlas-pathways-note" class="atlas-muted">Explore the energy solutions directory.</p>
+                        <div id="atlas-pathways-links"></div>
+                    </section>
+                </section>
+                <section class="atlas-ranking" aria-labelledby="atlas-ranking-title">
+                    <h2 id="atlas-ranking-title">Highest reported need</h2>
+                    <p id="atlas-ranking-caption" class="atlas-muted"></p>
+                    <ol id="atlas-ranking-list"></ol>
+                </section>
+            </div>
+            <details class="atlas-method">
+                <summary>Sources &amp; methodology</summary>
+                <div class="atlas-method-body">
+                    <p><strong>Data:</strong> World Bank World Development Indicators, 2023 observations, snapshot retrieved December 20, 2026 (WDI last updated December 16, 2026). All indicators use a common reference year for comparability; more recent years may be available. <a class="u" href="/atlas/indicators-2023.csv">Download the data (CSV)</a>.</p>
+                    <ul>
+                        <li><a href="https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS" class="u">Electricity access (EG.ELC.ACCS.ZS)</a> and <a class="u" href="https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS">clean cooking (EG.CFT.ACCS.ZS)</a> &mdash; Tracking SDG 7 partners.</li>
+                        <li><a class="u" href="https://data.worldbank.org/indicator/SH.H2O.BASW.ZS">Basic drinking water (SH.H2O.BASW.ZS)</a> and <a class="u" href="https://data.worldbank.org/indicator/SH.STA.BASS.ZS">basic sanitation (SH.STA.BASS.ZS)</a> &mdash; WHO/UNICEF Joint Monitoring Programme. Basic services do not necessarily meet the safely managed standard.</li>
+                        <li><a class="u" href="https://data.worldbank.org/indicator/SN.ITK.DEFC.ZS">Undernourishment (SN.ITK.DEFC.ZS)</a> &mdash; FAO model-based estimate of insufficient dietary energy intake. The reported 2.5% floor is represented as an upper bound; FAO uses three-year moving averages.</li>
+                        <li><a class="u" href="https://data.worldbank.org/indicator/SP.POP.TOTL">Population (SP.POP.TOTL)</a> &mdash; used to estimate affected people.</li>
+                    </ul>
+                    <p><strong>Calculations:</strong> The four service-access gaps equal 100% minus reported access; undernourishment is used directly. Estimated affected people equal the need share multiplied by population for 2023. Values are rounded for display and should be treated as estimates, not exact counts. Missing data are not estimated. Countries or territories with no polygon at this map scale remain selectable.</p>
+                    <p><strong>Interpretation:</strong> These national averages do not capture within-country disparities, overlap among needs, infrastructure reliability or the suitability of any particular intervention. The Atlas is a starting point for investigation, not a composite ranking or an investment-priority model.</p>
+                    <p>Map boundaries: <a class="u" href="https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/">Natural Earth, 1:110m</a>, via <a class="u" href="https://github.com/datasets/geo-countries">Geo Countries</a>, shown using the Equal Earth projection. Boundaries are approximate and do not imply a position on sovereignty. Small territories may not be visible at this scale.</p>
+                </div>
+            </details>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-grid wrap">
+            <div>
+                <p class="footer-brand">Parsimony <em>Earth</em></p>
+                <div class="footer-block">
+                    <h2>Subscribe</h2>
+                    <p><a href="#">Get each issue by email</a></p>
+                </div>
+                <div class="footer-block">
+                    <h2>Contact</h2>
+                    <p>Email address goes here</p>
+                </div>
+                <div class="footer-block">
+                    <h2>Search</h2>
+                    <form class="search" role="search" action="https://duckduckgo.com/" method="get">
+                        <input type="hidden" name="sites" value="parsimonyearth.com">
+                        <label for="q" class="visually-hidden">Search Parsimony Earth</label>
+                        <input id="q" type="search" name="q" placeholder="Search Parsimony Earth" required>
+                        <button type="submit" aria-label="Search">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            <nav class="footer-nav" aria-label="Footer">
+                <ul>
+                        <li><a href="/">Home</a></li>
+                        <li><a href="/landscape/">Landscape</a></li>
+                        <li><a href="/atlas/">Atlas</a></li>
+                        <li><a href="/archive/">Archive</a></li>
+                        <li><a href="/about/">About</a></li>
+                    <li class="gap"><a href="/privacy/">Privacy</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="wrap">
+            <div class="footer-legal">
+                <p>&copy; 2026 Parsimony Earth</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
