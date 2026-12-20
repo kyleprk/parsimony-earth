@@ -365,7 +365,12 @@ p { text-wrap: pretty; }
     padding-bottom: 28px;
     border-top: 1px solid rgba(255,255,255,0.35);
     font-size: 0.9rem;
+    display: flex;
+    justify-content: space-between;
+    gap: 8px 40px;
+    flex-wrap: wrap;
 }
+.footer-legal p:first-child { max-width: 44rem; }
 
 /* ---------- Responsive ---------- */
 @media (max-width: 760px) {

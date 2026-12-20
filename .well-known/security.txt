@@ -1,0 +1,5 @@
+Contact: https://github.com/kyleprk/parsimony-earth/security/advisories/new
+Expires: 2027-12-20T00:00:00Z
+Preferred-Languages: en
+Canonical: https://parsimonyearth.com/.well-known/security.txt
+Policy: https://github.com/kyleprk/parsimony-earth/security/policy
