@@ -319,10 +319,9 @@ p { text-wrap: pretty; }
 .footer-block { margin-bottom: 26px; font-size: 1rem; line-height: 1.45; }
 .footer-block h2 {
     font-size: 1rem;
-    font-weight: 400;
     text-transform: uppercase;
     letter-spacing: 0.01em;
-    opacity: 0.8;
+    font-weight: 600;
 }
 .footer-block a { text-decoration: underline; text-decoration-color: rgba(255,255,255,0.5); text-underline-offset: 0.2em; }
 .footer-block a:hover { text-decoration-color: #fff; }
@@ -353,7 +352,7 @@ p { text-wrap: pretty; }
     color: #fff;
     padding: 10px 0;
 }
-.search input::placeholder { color: rgba(255,255,255,0.85); }
+.search input::placeholder { color: #fff; }
 .search input::-webkit-search-cancel-button { display: none; }
 .search button {
     display: grid; place-items: center;
