@@ -2,6 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://parsimonyearth.com/</loc></url>
   <url><loc>https://parsimonyearth.com/landscape/</loc></url>
+  <url><loc>https://parsimonyearth.com/landscape/terrestrial/</loc></url>
+  <url><loc>https://parsimonyearth.com/landscape/water/</loc></url>
+  <url><loc>https://parsimonyearth.com/landscape/energy/</loc></url>
+  <url><loc>https://parsimonyearth.com/landscape/industry-materials/</loc></url>
+  <url><loc>https://parsimonyearth.com/landscape/buildings/</loc></url>
+  <url><loc>https://parsimonyearth.com/landscape/transportation/</loc></url>
+  <url><loc>https://parsimonyearth.com/landscape/methane-waste/</loc></url>
+  <url><loc>https://parsimonyearth.com/landscape/food-systems/</loc></url>
+  <url><loc>https://parsimonyearth.com/landscape/carbon-removal/</loc></url>
   <url><loc>https://parsimonyearth.com/natural-systems/</loc></url>
   <url><loc>https://parsimonyearth.com/archive/</loc></url>
   <url><loc>https://parsimonyearth.com/about/</loc></url>

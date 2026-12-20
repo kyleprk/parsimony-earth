@@ -152,7 +152,8 @@ p { text-wrap: pretty; }
     transition: color 0.15s ease-out, border-color 0.15s ease-out;
 }
 .site-nav a:hover { color: var(--ink); border-bottom-color: var(--green); }
-.site-nav a[aria-current="page"] { color: var(--ink); border-bottom-color: var(--green); }
+.site-nav a[aria-current="page"],
+.site-nav a[aria-current="location"] { color: var(--ink); border-bottom-color: var(--green); }
 
 /* ---------- Hero statement ---------- */
 .hero {
@@ -240,6 +241,7 @@ p { text-wrap: pretty; }
 .item-why strong { font-weight: 600; color: var(--ink); }
 
 /* ---------- Section pages ---------- */
+.category-back { margin-bottom: 20px; font-size: 0.95rem; color: var(--ink-soft); }
 .page-head {
     padding-top: clamp(32px, 7vh, 96px);
     padding-bottom: clamp(40px, 7vh, 80px);
