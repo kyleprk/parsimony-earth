@@ -425,14 +425,14 @@ p { text-wrap: pretty; }
 .field {
     display: grid;
     place-items: center;
-    aspect-ratio: 16 / 7;
+    height: clamp(6.5rem, 5rem + 3vw, 8.5rem);
     background: #f7f9f7;
     transition: background 0.2s ease-out;
 }
 .cat:hover .field { background: #eef5ef; }
 .icon {
     width: auto;
-    height: clamp(5.5rem, 4rem + 3.2vw, 7.75rem);
+    height: clamp(4rem, 3rem + 2vw, 5.25rem);
     overflow: visible;
     fill: none;
     stroke: var(--green);
@@ -452,7 +452,6 @@ p { text-wrap: pretty; }
     100% { stroke-dashoffset: 0; opacity: 1; }
 }
 .cat:hover .icon { transform: scale(1.06); stroke: var(--green-dark); }
-.cat-desc { font-weight: 300; font-size: 1rem; line-height: 1.45; color: var(--ink-soft); }
 
 /* Category sections */
 .cat-section {
