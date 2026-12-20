@@ -501,7 +501,7 @@ p { text-wrap: pretty; }
     border-radius: 50%;
     background: var(--green);
 }
-.credit { font-size: 0.95rem; color: var(--muted); padding: 24px 0 clamp(64px, 12vh, 140px); border-top: 1px solid var(--rule); }
+.cat-section:last-child { padding-bottom: clamp(64px, 12vh, 140px); }
 
 @media (max-width: 980px) {
     .cat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
