@@ -5,34 +5,18 @@
     <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self' data:; base-uri 'none'; upgrade-insecure-requests">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ParsimonyEarth</title>
+    <title>Parsimony Earth</title>
     <meta name="description" content="Exploring climate solutions at the frontier of science.">
     <link rel="canonical" href="https://parsimonyearth.com/">
-    <link rel="preload" href="/assets/fonts/source-serif-4-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="/assets/fonts/public-sans-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/source-serif-4-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
     <a class="skip-link" href="#main">Skip to content</a>
 
-    <div class="container">
-        <header class="masthead">
-            <h1 class="wordmark"><a href="/">Parsimony <em>Earth</em></a></h1>
-            <p class="tagline">Exploring climate solutions at the frontier of science.</p>
-
-            <div class="masthead-side">
-                <p class="label">Issue No. 1 &middot; Week of <span class="nowrap">Dec 14&ndash;20, 2026</span></p>
-                <form class="search" role="search" action="https://duckduckgo.com/" method="get">
-                    <input type="hidden" name="sites" value="parsimonyearth.com">
-                    <label for="q" class="visually-hidden">Search Parsimony Earth</label>
-                    <input id="q" type="search" name="q" placeholder="Search Parsimony Earth" required>
-                    <button type="submit" aria-label="Search">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-                    </button>
-                </form>
-            </div>
-        </header>
-
+    <header class="site-header wrap">
+        <a class="wordmark" href="/" aria-label="Parsimony Earth, home">Parsimony <em>Earth</em></a>
         <nav class="site-nav" aria-label="Sections">
             <ul>
                 <li><a href="/" aria-current="page">Home</a></li>
@@ -40,59 +24,95 @@
                 <li><a href="/natural-systems/">Natural Systems</a></li>
                 <li><a href="/policy/">Policy</a></li>
                 <li><a href="/highlights/">Highlights</a></li>
-                <li class="push"><a href="/archive/">Archive</a></li>
+                <li><a href="/archive/">Archive</a></li>
                 <li><a href="/about/">About</a></li>
             </ul>
         </nav>
+    </header>
 
-        <main id="main" class="front">
-            <article class="lead">
-                <div class="lead-figure" role="img" aria-label="Feature image placeholder"></div>
-                <p class="lead-caption">Image placeholder. Caption and credit go here.</p>
-                <h2><a href="#">What kind of metrics are best at translating grid capacity to policymakers? It's hard math, not the soft projections</a></h2>
-                <p class="lead-dek">An analysis of regional storage data finds that speculative economic models might generate lots of political goodwill, but it's pure physics that dictate deployment realities.</p>
-                <p class="byline"><span>By Author Name</span><span>Dec 18, 2026</span><span>8 min read</span></p>
+    <main id="main" class="wrap">
+        <section class="hero">
+            <h1>A weekly guide to the climate solutions that hold up to the <em>evidence</em>.</h1>
+        </section>
+
+        <section class="intro" aria-label="About this briefing">
+            <p>Each week we pick one analysis, one paper and one piece of media, and explain <a class="u" href="#this-week">why we chose them</a>.</p>
+            <p>We favour work that makes its assumptions explicit and lets physics, data and real constraints do the talking.</p>
+            <p>Browse <a class="u" href="/archive/">past issues</a>, or <a class="u" href="#">subscribe</a> to get the next one by email.</p>
+        </section>
+
+        <section class="issue" id="this-week" aria-labelledby="this-week-title">
+            <div class="issue-head">
+                <h2 id="this-week-title">This week</h2>
+                <p>Issue No. 1 &middot; Week of <span class="nowrap">Dec 14&ndash;20, 2026</span></p>
+            </div>
+
+            <article class="item">
+                <p class="item-kind">Analysis</p>
+                <div>
+                    <h3><a href="#">What kind of metrics are best at translating grid capacity to policymakers? It&rsquo;s hard math, not the soft projections</a></h3>
+                    <p class="item-meta">By Author Name &middot; Dec 18, 2026 &middot; 8 min read</p>
+                    <p class="item-why">An analysis of regional storage data finds that speculative economic models might generate lots of political goodwill, but it&rsquo;s pure physics that dictate deployment realities.</p>
+                </div>
             </article>
 
-            <section class="picks" aria-labelledby="picks-title">
-                <h2 id="picks-title" class="picks-title">This week&rsquo;s picks</h2>
-
-                <article class="pick">
+            <article class="item">
+                <p class="item-kind">Paper of the week</p>
+                <div>
                     <h3><a href="#">Dynamic Modeling of Next-Generation Geothermal Grids</a></h3>
-                    <p class="citation"><span class="kind">Paper of the week</span> &middot; Journal article, 2026 &middot; Peer-reviewed</p>
-                    <p class="authors">Dr. Sarah Jenkins &amp; The MIT Earth Lab</p>
-                    <p class="why"><strong>Why we selected it:</strong> This paper cuts through the noise of speculative geothermal scaling, offering a parsimonious model based strictly on thermodynamic constraints and existing drilling data.</p>
-                    <span class="more" aria-hidden="true">Read the paper <span class="arrow">&rarr;</span></span>
-                </article>
+                    <p class="item-meta">Dr. Sarah Jenkins &amp; The MIT Earth Lab &middot; Journal article, 2026 &middot; Peer-reviewed</p>
+                    <p class="item-why"><strong>Why we selected it:</strong> This paper cuts through the noise of speculative geothermal scaling, offering a parsimonious model based strictly on thermodynamic constraints and existing drilling data.</p>
+                </div>
+            </article>
 
-                <article class="pick">
+            <article class="item">
+                <p class="item-kind">Media of the week</p>
+                <div>
                     <h3><a href="#">Interactive: Global Ocean Heat Content Anomalies <span class="nowrap">(2000&ndash;2025)</span></a></h3>
-                    <p class="citation"><span class="kind">Media of the week</span> &middot; Interactive visualization, 2025</p>
-                    <p class="authors">NOAA Earth System Research Laboratory</p>
-                    <p class="why"><strong>Why we selected it:</strong> This interactive model distills decades of complex oceanic temperature changes into a clean, visually striking tool that requires zero assumptions to understand.</p>
-                    <span class="more" aria-hidden="true">View the media <span class="arrow">&rarr;</span></span>
-                </article>
-            </section>
-        </main>
-
-        <aside class="subscribe" aria-label="Subscribe">
-            <p>Get the weekly picks in your inbox.</p>
-            <div class="subscribe-links">
-                <a class="text-link" href="/archive/">Previous issues</a>
-                <a class="button" href="#">Subscribe</a>
-            </div>
-        </aside>
-    </div>
+                    <p class="item-meta">NOAA Earth System Research Laboratory &middot; Interactive visualization, 2025</p>
+                    <p class="item-why"><strong>Why we selected it:</strong> This interactive model distills decades of complex oceanic temperature changes into a clean, visually striking tool that requires zero assumptions to understand.</p>
+                </div>
+            </article>
+        </section>
+    </main>
 
     <footer class="site-footer">
-        <div class="footer-inner">
-            <span class="footer-brand">Parsimony <em>Earth</em></span>
-            <ul class="footer-links">
-                <li><a href="/about/">About</a></li>
-                <li><a href="/archive/">Archive</a></li>
-                <li><span>&copy; 2026 Parsimony Earth</span></li>
-            </ul>
+        <div class="footer-grid wrap">
+            <div>
+                <p class="footer-brand">Parsimony <em>Earth</em></p>
+                <div class="footer-block">
+                    <h2>Subscribe</h2>
+                    <p><a href="#">Get each issue by email</a></p>
+                </div>
+                <div class="footer-block">
+                    <h2>Contact</h2>
+                    <p>Email address goes here</p>
+                </div>
+                <div class="footer-block">
+                    <h2>Search</h2>
+                    <form class="search" role="search" action="https://duckduckgo.com/" method="get">
+                        <input type="hidden" name="sites" value="parsimonyearth.com">
+                        <label for="q" class="visually-hidden">Search Parsimony Earth</label>
+                        <input id="q" type="search" name="q" placeholder="Search Parsimony Earth" required>
+                        <button type="submit" aria-label="Search">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            <nav class="footer-nav" aria-label="Footer">
+                <ul>
+                        <li><a href="/">Home</a></li>
+                        <li><a href="/emerging-tech/">Emerging Tech</a></li>
+                        <li><a href="/natural-systems/">Natural Systems</a></li>
+                        <li><a href="/policy/">Policy</a></li>
+                        <li><a href="/highlights/">Highlights</a></li>
+                        <li><a href="/archive/">Archive</a></li>
+                        <li><a href="/about/">About</a></li>
+                </ul>
+            </nav>
         </div>
+        <div class="wrap"><p class="footer-legal">&copy; 2026 Parsimony Earth</p></div>
     </footer>
 </body>
 </html>
